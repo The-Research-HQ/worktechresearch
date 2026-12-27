@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "worktechresearch": {
+      "type": "http",
+      "url": "https://worktechresearch.com/mcp"
+    }
+  }
+}

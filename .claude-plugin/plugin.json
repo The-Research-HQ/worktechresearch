@@ -1,0 +1,13 @@
+{
+  "name": "worktechresearch",
+  "displayName": "Work Tech Research",
+  "version": "1.1.0",
+  "description": "Sourced records on workplace software from Work Tech Research: shortlist and compare products, estimate costs and prepare sales calls. Includes templates for OKRs.",
+  "author": {
+    "name": "The Research HQ",
+    "email": "editors@theresearchhq.com"
+  },
+  "homepage": "https://worktechresearch.com/tools/mcp-server/",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://worktechresearch.com/privacy/"
+}
